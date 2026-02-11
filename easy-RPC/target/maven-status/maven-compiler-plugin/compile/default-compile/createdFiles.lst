@@ -1,0 +1,3 @@
+server\HttpServer.class
+server\VerxHttpSercer.class
+registry\LocalRegistry.class

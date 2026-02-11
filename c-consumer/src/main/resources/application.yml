@@ -1,0 +1,5 @@
+rpc.name=ccccc
+rpc.version=3.0
+rpc.serverPort=8081
+rpc.mock = true
+rpc.serializer=json

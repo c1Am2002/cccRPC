@@ -1,0 +1,8 @@
+package serializer;
+//序列化器键名
+public interface SerializerKey {
+    String JDK = "jdk";
+    String JSON = "json";
+    String HESSIAN = "hessian";
+    String KRYO = "kryo";
+}

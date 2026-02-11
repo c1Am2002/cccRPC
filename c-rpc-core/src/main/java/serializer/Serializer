@@ -1,0 +1,4 @@
+jdk=serializer.JDKserializer
+json=serializer.JsonSerializer
+kryo=serializer.KryoSerializer
+hessian=serializer.HessianSerializer
